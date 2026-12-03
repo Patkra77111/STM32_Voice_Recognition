@@ -1,0 +1,32 @@
+# --- KiCad ---
+*-backups/
+*.lck
+~*
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+*.000
+*.bak
+*.bck
+*.erc
+*.drc
+*.rpt
+
+# --- Firmware / STM32 / IDE ---
+build/
+Debug/
+Release/
+.pio/
+.vscode/
+.settings/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# --- Systemowe ---
+.DS_Store
+Thumbs.db
